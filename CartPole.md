@@ -26,6 +26,10 @@ To experiment with different gains and pole angle references, create new example
 
 `python CartPole.py test_control_pole_angle`
 
+## Notes
+* We were able to reproduce Rupert Young experiment with the same set of gains
+
+
 # Move Cart to a given place
 Another, little bit more complex case, is to move the cart to a given position keeping the pole upright the whole time.
 
