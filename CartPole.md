@@ -29,6 +29,11 @@ To experiment with different gains and pole angle references, create new example
 # Move Cart to a given place
 Another, little bit more complex case, is to move the cart to a given position keeping the pole upright the whole time.
 
-For this case a new control unit was added on top of the hierarchy
+For this case a new control unit was added on top of the hierarchy:
+
+* to move Cart to a given position change Pole Angle
+* feed this Pole Angle as reference to the existing control hierarchy
+
+
 
 
