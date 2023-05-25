@@ -8,10 +8,12 @@ The available sensor are:
 
 And the only actuator is to apply a fixed force in one of the two directions (right or left) which will cause to move the cart.
 
-There are many control scenarios 
+There are many control scenarios:
 
+# Keep the pole upright
+This is the most basic scenario: just keep the pole upright regarding any perturbation.
 
-Implements Rupert Young hierarchy of Control Unit to control OpenAI Gym Cart Pole (https://perceptualrobots.github.io/pct/examples.html).
+For this case the Rupert Young's [hierarchy of Control Units](https://perceptualrobots.github.io/pct/examples.html) was followed.
 
 Basic idea: main perception is Pole Angle must be upright, but it is not possible to directly change it given the only actuator available is Action (which applies a force to the cart), so the following hierarchy is necessary:
 
@@ -20,6 +22,8 @@ Basic idea: main perception is Pole Angle must be upright, but it is not possibl
 * to change Cart Position change Cart Speed
 * to change Cart Speed apply Action
 
-To experiment with different gains and pole angle references, create new examples in CarPole.test.
+To experiment with different gains and pole angle references, create new examples in `CarPole.test` case 'test_control_pole_angle', to run it:
 
-Run CartPole.py to test it.
+`python CartPole.py test_control_pole_angle`
+
+
