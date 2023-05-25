@@ -26,4 +26,9 @@ To experiment with different gains and pole angle references, create new example
 
 `python CartPole.py test_control_pole_angle`
 
+# Move Cart to a given place
+Another, little bit more complex case, is to move the cart to a given position keeping the pole upright the whole time.
+
+For this case a new control unit was added on top of the hierarchy
+
 
