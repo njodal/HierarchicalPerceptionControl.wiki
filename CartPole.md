@@ -1,3 +1,9 @@
+# Problem description
+There is a Cart with a freely moving Pole on it. The cart moves over a rail in just one dimension:
+
+
+# Simulations
+
 [[Gymnasium]] provides this [environment](https://gymnasium.farama.org/environments/classic_control/cart_pole/) to simulate a Cart with a freely moving Pole in it. 
 
 The available sensor are:
