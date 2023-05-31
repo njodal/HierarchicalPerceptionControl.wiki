@@ -7,7 +7,8 @@ There is a Cart with a freely moving Pole on it. The cart moves over a rail in j
 
 <img width="373" alt="Screen Shot 2023-05-31 at 11 22 01 AM" src="https://github.com/njodal/HierarchicalPerceptionControl/assets/28706901/e1095f14-3f3c-4173-942f-db96ebb13b9e">
 
-
+Source: [Design and application of adaptive PID controller based
+on asynchronous advantage actor–critic learning method(https://d-nb.info/1208071297/34)
 # Simulations
 
 [[Gymnasium]] provides this [environment](https://gymnasium.farama.org/environments/classic_control/cart_pole/) to simulate a Cart with a freely moving Pole in it. 
