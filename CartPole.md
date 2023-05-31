@@ -9,6 +9,9 @@ There is a Cart with a freely moving Pole on it. The cart moves over a rail in j
 
 Source: [Design and application of adaptive PID controller based
 on asynchronous advantage actor–critic learning method](https://d-nb.info/1208071297/34)
+
+See [CartPole Equations](https://sharpneat.sourceforge.io/research/cart-pole/cart-pole-equations.html) for a more in deep analysis.
+ 
 # Simulations
 
 [[Gymnasium]] provides this [environment](https://gymnasium.farama.org/environments/classic_control/cart_pole/) to simulate a Cart with a freely moving Pole in it. 
