@@ -1,6 +1,12 @@
 # Problem description
 There is a Cart with a freely moving Pole on it. The cart moves over a rail in just one dimension:
 
+<img width="374" alt="Screen Shot 2023-05-31 at 11 19 05 AM" src="https://github.com/njodal/HierarchicalPerceptionControl/assets/28706901/36b71212-d6ba-4bd7-b2e2-4ad29ee14704">
+
+# Kinematic Equations
+
+<img width="373" alt="Screen Shot 2023-05-31 at 11 22 01 AM" src="https://github.com/njodal/HierarchicalPerceptionControl/assets/28706901/e1095f14-3f3c-4173-942f-db96ebb13b9e">
+
 
 # Simulations
 
