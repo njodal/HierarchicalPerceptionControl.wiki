@@ -4,3 +4,7 @@ The goal of this project is to implement a simple implementation of [Perceptual 
 [[Gymnasium]] provides a simulation environment [here](https://gymnasium.farama.org/environments/classic_control/) for a set of classical control examples. Some of them:
 
 * [[CartPole]]
+
+# Other Control Examples
+
+* [[CarControl]]
