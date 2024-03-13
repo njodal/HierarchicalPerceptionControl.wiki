@@ -46,6 +46,10 @@ To experiment with different gains and pole angle references, create new example
 
 `python CartPole.py test_control_pole_angle`
 
+To play with different tunning parameters use:
+
+`python view_cart_pole_control.py` 
+
 ## Notes
 * We were able to reproduce Rupert Young experiment with the same set of gains
 
@@ -57,6 +61,11 @@ For this case a new control unit was added on top of the hierarchy:
 
 * to move Cart to a given position change Pole Angle
 * feed this Pole Angle as reference to the existing control hierarchy
+
+To see the effect of differents parameters values use:
+
+`python view_cart_pole_move.py`
+
 
 
 
