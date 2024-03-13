@@ -14,4 +14,13 @@ This can be done with the following hierarchy of controls:
 * Brake Pedal
   * same with the brake pedal
 
+To view how the process react see:
+
+`python view_car_speed.py`
+
+To use different kind of controllers add a parameter one of the hiearchies defined in directory cars (like simple_speed_control.yaml or fuzzy_speed_control.yaml):
+
+`python view_car_speed.py simple_speed_control.yaml`
+
+
 
