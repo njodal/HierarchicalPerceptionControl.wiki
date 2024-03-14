@@ -12,6 +12,16 @@ The control is defined in the [[Controls File]] using these parameters:
      reference:  <name of the reference signal, can be one defined in the references section or output of another control>
      sensor:     <name of the perception signal>
      definition: <defines the parameters of the control unit, see Types of Control Unit>
+     output:     <name of the output signal>
+```
+Example: 
+
+```
+- control:
+     name:       control_speed
+     reference:  ref_speed
+     sensor:     speed
+     definition: {type: P, gain: 2.0, bounds: [-2.0, 2.0], lag: 0.2, debug: True}
      output:     ref_acceleration
 ```
 
