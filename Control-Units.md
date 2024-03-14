@@ -21,9 +21,17 @@ This framework comes with a set of different types of Control Units, but all hav
   * prints values
 
 # PID
-This is probably the most used control unit. There are many variation, the one implemented here are:
+This is probably the most used control unit. There are many variation, the ones implemented here are:
+
+## P
+It is the simplest control unit, the output it's just a proportional value of the error:
+`output = P*error` 
 
 ## PID
+The formula is:
+
+`output = P*error + I*integral(error) + D*derivative(error)`
+
 It has three gains:
 * P: proportional
 * I: integrative
