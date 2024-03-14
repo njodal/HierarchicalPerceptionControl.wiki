@@ -4,7 +4,7 @@ A Control Unit in this framework is an artifact whose mission is, given a Refere
 
 # Definition
 
-The control is defined in the [[Controls File]] using these parameters:
+The control is defined in the [[Control Definition File]] using these parameters:
 
 ```
 - control:
