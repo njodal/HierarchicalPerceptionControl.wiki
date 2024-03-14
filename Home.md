@@ -1,6 +1,6 @@
 The goal of this project is to implement a simple implementation of [Perceptual Control Theory](https://en.wikipedia.org/wiki/Perceptual_control_theory) (aka PCT) to be applied in the robotics field.
 
-Following the PCT, a plant can be controlled by a hierarchy of simple control units. In this framework the hierarchy is defined in a declarative way in an YAML file (like [Inverted Pendulum Control](https://github.com/njodal/HierarchicalPerceptionControl/blob/master/car_pole_control/pct_cart_pole_at_angle.yaml)), so no any Python programming is needed.
+Following the PCT, a plant can be controlled by a hierarchy of [[Control Units]]. In this framework the hierarchy is defined in a declarative way in an YAML file (like [Inverted Pendulum Control](https://github.com/njodal/HierarchicalPerceptionControl/blob/master/car_pole_control/pct_cart_pole_at_angle.yaml)), so no any Python programming is needed.
 
 # Examples
 
