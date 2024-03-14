@@ -27,12 +27,12 @@ actuators:   # defines the plant actuators
       min_value: 0
       max_value: 100
 
-parameters:
-  - parameter:
-      name: k_p
+parameters:  # defines all the constants (usually control gains) to be used elsewhere
+  - parameter:  # this is an example of gain used in the control 'control_speed'
+      name:  k_p
       value: 2.0
 
-controls:
+controls:    # defines all the control units that used
   - control:
       name:       control_speed
       reference:  ref_speed
