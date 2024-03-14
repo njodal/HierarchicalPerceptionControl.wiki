@@ -57,4 +57,15 @@ It has three gains (parameters):
 * I: integrative
 * D: derivative
 
+Example:
+
+```
+  - control:
+      name:       control_speed
+      reference:  ref_speed
+      sensor:     speed
+      definition: {type: PID, gains: [k_p, 0.0, 0.0], bounds: [-2.0, 2.0], lag: 0.2, debug: True}
+      output:     ref_acceleration
+```
+
 
