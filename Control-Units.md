@@ -6,6 +6,12 @@ This framework comes with a set of different types of Control Units, but all hav
 
 * name
   * useful for debugging
+* dt
+  * default control time period 
+  * default: 0.1 seconds
+* min_dt
+  * discard derivative of error for dt less than this
+  * default: 0.0001 seconds
 * bounds
   * min and max value for output, useful to avoid sending an output to the plant that is invalid or can damage the machine
   * default: no constraint
@@ -24,15 +30,29 @@ This framework comes with a set of different types of Control Units, but all hav
 This is probably the most used control unit. There are many variation, the ones implemented here are:
 
 ## P
-It is the simplest control unit, the output it's just a proportional value of the error:
+It is one of the simplest control units, the output it's just a proportional value of the error:
+
 `output = P*error` 
+
+So the only additional parameter is P.
+
+Example: 
+
+`
+  - control:
+      name:       control_speed
+      reference:  ref_speed
+      sensor:     speed
+      definition: {type: P, gain: 2.0, bounds: [-2.0, 2.0], lag: 0.2, debug: True}
+      output:     ref_acceleration
+`
 
 ## PID
 The formula is:
 
 `output = P*error + I*integral(error) + D*derivative(error)`
 
-It has three gains:
+It has three gains (parameters):
 * P: proportional
 * I: integrative
 * D: derivative
