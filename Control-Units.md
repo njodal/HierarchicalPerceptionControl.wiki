@@ -59,7 +59,10 @@ The particular parameters are:
   * max absolute value the error integral can have. useful to avoid big values that cause instability
   * default: no restriction
 * integrator_length
-  * max number of item to use in the integral of error (just use the last 'integrator_length' items). similar useful of i_windup 
+  * max number of item to use in the integral of error (just use the last 'integrator_length' items). similar useful of i_windup
+* integrator_reset
+  * whether reset the integral of error when the reference changes
+  * default: False 
 
 Example:
 
