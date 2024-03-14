@@ -39,11 +39,11 @@ So the only additional parameter is P.
 Example: 
 
 `- control:
-      name:       control_speed
-      reference:  ref_speed
-      sensor:     speed
-      definition: {type: P, gain: 2.0, bounds: [-2.0, 2.0], lag: 0.2, debug: True}
-      output:     ref_acceleration
+     name:       control_speed
+     reference:  ref_speed
+     sensor:     speed
+     definition: {type: P, gain: 2.0, bounds: [-2.0, 2.0], lag: 0.2, debug: True}
+     output:     ref_acceleration
 `
 
 ## PID
