@@ -52,10 +52,14 @@ The formula is:
 
 `output = P*error + I*integral(error) + D*derivative(error)`
 
-It has three gains (parameters):
-* P: proportional
-* I: integrative
-* D: derivative
+The particular parameters are:
+* gains
+  * it is a list with the 3 gains (P, I, D)
+* i_windup
+  * max absolute value the error integral can have. useful to avoid big values that cause instability
+  * default: no restriction
+* integrator_length
+  * max number of item to use in the integral of error (just use the last 'integrator_length' items). similar useful of i_windup 
 
 Example:
 
