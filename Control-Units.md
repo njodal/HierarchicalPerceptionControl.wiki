@@ -38,8 +38,7 @@ So the only additional parameter is P.
 
 Example: 
 
-`
-  - control:
+`- control:
       name:       control_speed
       reference:  ref_speed
       sensor:     speed
