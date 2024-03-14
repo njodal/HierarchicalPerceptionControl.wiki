@@ -2,6 +2,8 @@ A Control Unit in this framework is an artifact whose mission is, given a Refere
 
 `output = f(reference, perception)`
 
+# Types of Control Units
+
 This framework comes with a set of different types of Control Units, but all have a set of common parameters:
 
 * name
@@ -26,10 +28,10 @@ This framework comes with a set of different types of Control Units, but all hav
 * debug
   * prints values
 
-# PID
+## PID
 This is probably the most used control unit. There are many variation, the ones implemented here are:
 
-## P
+### P
 It is one of the simplest control units, the output it's just a proportional value of the error:
 
 `output = P*error` 
@@ -47,7 +49,7 @@ Example:
      output:     ref_acceleration
 ```
 
-## PID
+### PID
 The formula is:
 
 `output = P*error + I*integral(error) + D*derivative(error)`
