@@ -2,7 +2,20 @@ A Control Unit in this framework is an artifact whose mission is, given a Refere
 
 `output = f(reference, perception)`
 
-# Types of Control Units
+# Definition
+
+The control is defined in the [[Controls File]] using these parameters:
+
+```
+- control:
+     name:       <name of the control> 
+     reference:  <name of the reference signal, can be one defined in the references section or output of another control>
+     sensor:     <name of the perception signal>
+     definition: <defines the parameters of the control unit, see Types of Control Unit>
+     output:     ref_acceleration
+```
+
+# Types of Control Unit
 
 This framework comes with a set of different types of Control Units, but all have a set of common parameters:
 
