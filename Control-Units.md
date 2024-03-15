@@ -51,7 +51,7 @@ This framework comes with a set of different types of Control Units, but all hav
 * debug
   * prints values
 
-## PID
+## Proportional 
 This is probably the most used type of control unit. There are many variation, the ones implemented here are:
 
 ### P
@@ -105,7 +105,7 @@ Example:
 In this case the formula is:
 
 ```
-o(t)      = o(t-1) + I*e + P*delta(e) + D*delta2(e)
+output(t) = output(t-1) + I*e + P*delta(e) + D*delta2(e)
 delta(e)  = e(t) - e(t-1)
 delta2(e) = e(t) - 2*e(t-1) + e(t-2)
 ```
@@ -119,6 +119,21 @@ See [here](https://d-nb.info/1208071297/34) for more details.
       sensor:     speed
       definition: {type: IncrementalPID, gains: [0.1, 1.0, 0.01], bounds: [-2.0, 2.0]}
       output:     ref_acceleration
+```
+### PCU
+It is the most used in [[Perceptual Control Theory]].
+
+`output(t) = output(t-1) + (G*error - output(t-1))/S` 
+
+Example: 
+
+```
+- control:
+     name:       control_speed
+     reference:  ref_speed
+     sensor:     speed
+     definition: {type: PCU, g: 2.0, s:1.0, bounds: [-2.0, 2.0]}
+     output:     ref_acceleration
 ```
 
 ## BangBang
