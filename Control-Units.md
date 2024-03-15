@@ -133,9 +133,9 @@ Parameters:
   * output value when error is negative
   * default: 0
 * above_value
-  * output valeu when error is positive
+  * output value when error is positive
   * default: 0
 * hysteresis
   * range around error=0 where the output must be equal as the last time. it is useful to avoid turning on and off a motor when the error is pretty small
-  * default: 0  (no hystersis)
+  * default: 0  (no hysteresis)
 
