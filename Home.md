@@ -1,6 +1,6 @@
 This framework provides a Domain Specific Language to easily create a set of controllers to control a plant (usually a robot), without the need of programming in Python.
 
-It follows the [Perceptual Control Theory](https://en.wikipedia.org/wiki/Perceptual_control_theory) (aka [[PCT]]) so the controllers are arranged in a hierarchy in a YAML file known as the [[Control Definition File]] (ex: [Inverted Pendulum Control](https://github.com/njodal/HierarchicalPerceptionControl/blob/master/car_pole_control/pct_cart_pole_at_angle.yaml)).
+It follows the Perceptual Control Theory (aka [[PCT]]) so the controllers are arranged in a hierarchy in a YAML file known as the [[Control Definition File]] (ex: [Inverted Pendulum Control](https://github.com/njodal/HierarchicalPerceptionControl/blob/master/car_pole_control/pct_cart_pole_at_angle.yaml)).
 
 Some of the examples that comes built in are:
 
