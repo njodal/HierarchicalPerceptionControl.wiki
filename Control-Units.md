@@ -52,7 +52,7 @@ This framework comes with a set of different types of Control Units, but all hav
   * prints values
 
 ## PID
-This is probably the most used control unit. There are many variation, the ones implemented here are:
+This is probably the most used type of control unit. There are many variation, the ones implemented here are:
 
 ### P
 It is one of the simplest control units, the output it's just a proportional value of the error:
@@ -110,6 +110,32 @@ delta(e)  = e(t) - e(t-1)
 delta2(e) = e(t) - 2*e(t-1) + e(t-2)
 ```
 
-See [here](https://d-nb.info/1208071297/34).
+See [here](https://d-nb.info/1208071297/34) for more details.
 
-It has the same parameters as a PID.
+```
+  - control:
+      name:       control_speed
+      reference:  ref_speed
+      sensor:     speed
+      definition: {type: IncrementalPID, gains: [0.1, 1.0, 0.01], bounds: [-2.0, 2.0]}
+      output:     ref_acceleration
+```
+
+## BangBang
+
+Also known as OnOff controller, it is the simplest kind of controller: the output is just one of two values.
+
+It is the kind of controller used in refrigerators, where the motor is running or not. See [Wikipedia](https://en.wikipedia.org/wiki/Bang%E2%80%93bang_control) for more details.
+
+Parameters:
+
+* below_value
+  * output value when error is negative
+  * default: 0
+* above_value
+  * output valeu when error is positive
+  * default: 0
+* hysteresis
+  * range around error=0 where the output must be equal as the last time. it is useful to avoid turning on and off a motor when the error is pretty small
+  * default: 0  (no hystersis)
+
