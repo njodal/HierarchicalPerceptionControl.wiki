@@ -100,4 +100,16 @@ Example:
       output:     ref_acceleration
 ```
 
+### Incremental PID
 
+In this case the formula is:
+
+```
+o(t)      = o(t-1) + I*e + P*delta(e) + D*delta2(e)
+delta(e)  = e(t) - e(t-1)
+delta2(e) = e(t) - 2*e(t-1) + e(t-2)
+```
+
+See [here](https://d-nb.info/1208071297/34).
+
+It has the same parameters as a PID.
