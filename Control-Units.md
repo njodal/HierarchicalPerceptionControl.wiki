@@ -121,7 +121,7 @@ See [here](https://d-nb.info/1208071297/34) for more details.
       output:     ref_acceleration
 ```
 ### PCU
-It is the most used in [[Perceptual Control Theory]].
+It is the most used in [[PCT]].
 
 `output(t) = output(t-1) + (G*error - output(t-1))/S` 
 
