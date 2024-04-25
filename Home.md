@@ -14,5 +14,10 @@ Some of the examples that comes built in are:
 
 [[Playgrounds]]
 
+# Miscellaneous
+
+* [[Why a Proportional Controller can reach the Reference value]]
+
+
 
 
