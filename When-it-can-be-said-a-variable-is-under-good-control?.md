@@ -38,7 +38,7 @@ $$
 a first approach to quantify the quality of control is:
 
 $$
-q = \sum_{i=0}^{i=n} |e(i)| 
+q = \sum_{i=0}^{n} |e(i)| 
 $$
 
 where min values represent better control (assuming r is fixed and n is big enough).
