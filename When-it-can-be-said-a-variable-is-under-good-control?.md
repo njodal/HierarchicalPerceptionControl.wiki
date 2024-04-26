@@ -41,19 +41,23 @@ $$
 \sum_{0}^{n} |e| 
 $$
 
-where min values represent better control.
+where min values represent better control (assuming r is fixed and n is big enough).
 
+Checking the formula with the above criteria:
 
-so the new criteria must be (assuming r remains unchanged):
+## Good signs
+1. p actually match r
+  * this means |e| tend to 0, so the formula is ok
+2. it did not take to long
+  * also correct, smaller values represent the match was sooner
 
-1. e is smaller over time (good):
+## Bad signs
+1. p runs out of bounds
+  * correct, the summation will be big
+2. p never match r
+  * correct, summation will be also big (but not that bad as in case before)
+3. p oscillate around r
+  * correct, given the summation is with |e| summation will be big
+4. p overrun r
+  * incorrect, this case is not comtemplate in the formula
 
-$$
-|e| \to 0
-$$
-
-2. e converge quickly to 0 (good):
-
-$$
-\sum |e| 
-$$
