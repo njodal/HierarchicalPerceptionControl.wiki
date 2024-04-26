@@ -45,3 +45,9 @@ p(4) = X*Y*(X^2 + X + 1) + Y = Y*(X^3 + X^2 + X + 1)
 ... 
 ```
 
+So:
+
+```
+p(i + 1) = Y*sum(X^j) where j in range(0, i)
+```
+
