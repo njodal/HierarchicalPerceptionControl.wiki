@@ -75,9 +75,9 @@ $$
 
 In general:
 
-```
-p(i + 1) = Y*(sum(X^j) for j in range(0, i))
-```
+$$
+p(i + 1) = Y * \sum_{j=0}^{i} X^j 
+$$
 
 Given the formula:
 
