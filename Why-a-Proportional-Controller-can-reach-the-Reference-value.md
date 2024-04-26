@@ -25,6 +25,7 @@ Where:
 * dt: time at which each o is calculated
 
 Suppose that r and D remains constant, so taking both equations:
+
 $$
 h = 1
 $$
