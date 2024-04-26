@@ -117,7 +117,7 @@ $$
 
 so the only way to p tend to r is with D = 0
 
-*QED!
+**QED**
 
 
 
