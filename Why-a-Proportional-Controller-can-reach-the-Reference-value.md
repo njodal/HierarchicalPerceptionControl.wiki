@@ -64,15 +64,16 @@ $$
 p(2) = X * Y + Y = Y * (X + 1)
 $$
 
+
 $$
-p(3) = X*Y(X + 1) + Y = Y*(X^2 + X + 1)
+p(3) = X * Y(X + 1) + Y = Y * (X^2 + X + 1)
 $$
 
 $$
-p(4) = X*Y*(X^2 + X + 1) + Y = Y*(X^3 + X^2 + X + 1)
+p(4) = X * Y * (X^2 + X + 1) + Y = Y * (X^3 + X^2 + X + 1)
 $$
 
-So:
+In general:
 
 ```
 p(i + 1) = Y*(sum(X^j) for j in range(0, i))
