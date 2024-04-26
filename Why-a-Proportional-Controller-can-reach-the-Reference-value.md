@@ -112,7 +112,7 @@ $$
 if n is big enough X^n will tend to 0, so:
 
 $$
-r = \frac{Y}{1 - X} 
+r \aprox \frac{Y}{1 - X} 
 $$
 
 
