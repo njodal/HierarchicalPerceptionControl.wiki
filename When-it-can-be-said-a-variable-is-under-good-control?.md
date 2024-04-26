@@ -17,3 +17,11 @@ The purpose of this article is to detail, just looking at the above graph, the s
 
 1. p actually match r
 2. it did not take too much
+
+# Signs of bad control
+
+1. p runs out of bounds
+2. p never comes close to r
+3. p oscillate around r 
+4. p overrun r (sometimes this is bad, but not always)
+
