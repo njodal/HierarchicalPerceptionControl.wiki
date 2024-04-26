@@ -49,7 +49,8 @@ So:
 
 ```
 p(i + 1) = Y*sum(X^j) for j in range(0, i)
-p(i+1) = Y*\(\sum_{i=0}^{n-1} X^i\)
+p(i+1) = Y*$\sum_{i=0}^{n-1} X^i$
+
 
 ```
 
