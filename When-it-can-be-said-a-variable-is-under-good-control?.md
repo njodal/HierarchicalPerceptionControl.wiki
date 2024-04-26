@@ -35,3 +35,11 @@ $$
 e = r - p
 $$
 
+so the new criteria must be (assuming r remains unchanged):
+
+1. e is smaller over time:
+
+$$
+\delta e \to 0
+$$
+
