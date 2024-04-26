@@ -25,3 +25,13 @@ The purpose of this article is to detail, just looking at the above graph, the s
 3. p oscillate around r 
 4. p overrun r (sometimes this is bad, but not always)
 
+# How to quantify the quality of control
+
+If it is possible to define a formula that measure the quality of control, some learning strategies can be applied in order to automatically adjust the controller parameters.
+
+Given p and r both changes, seems better to measure the error instead:
+
+$$
+e = r - p
+$$
+
