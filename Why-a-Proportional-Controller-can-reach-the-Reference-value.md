@@ -27,7 +27,6 @@ Where:
 Suppose that r and D remains constant, so taking both equations:
 
 $$
-
 p(i+1) = p(i) + (K*(r - p(i) + D)*dt
 $$
 
