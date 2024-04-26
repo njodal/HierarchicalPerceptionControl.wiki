@@ -106,8 +106,15 @@ Which implies that to allow a bigger K dt must be smaller.
 Going back to the main question, in the long term it is required that p equals r, so:
 
 $$
-r = Y * \frac{1 - X^i}{1 - X} 
+r = Y * \frac{1 - X^n}{1 - X} 
 $$
+
+if n is big enough X^n will tend to 0, so:
+
+$$
+r = Y * \frac{1 - X} 
+$$
+
 
 
 
