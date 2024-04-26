@@ -39,7 +39,9 @@ Developing the equations:
 ```
 p(0) = 0
 p(1) = Y
-p(2) = X*Y + Y
-p(3) = X*(X*Y + Y) + Y = Y*X^2 + Y*X + Y
+p(2) = X*Y + Y = Y*(X + 1)
+p(3) = X*Y(X + 1) + Y = Y*(X^2 + X + 1)
+p(4) = X*Y*(X^2 + X + 1) + Y = Y*(X^3 + X^2 + X + 1)
+... 
 ```
 
