@@ -51,7 +51,7 @@ Checking the formula with the above criteria:
 
 ## Good signs
 1. p actually match r
-  ** this means |e| tend to 0, so the formula is ok
+  * this means |e| tend to 0, so the formula is ok
 2. it did not take to long
   * also correct, smaller values represent the match was achieved sooner
 
@@ -63,5 +63,8 @@ Checking the formula with the above criteria:
 3. p oscillate around r
   * correct, given the summation is with |e| summation will be big
 4. p overrun r
-  * incorrect, this case is not comtemplate in the formula
+  * incorrect, this case is not contemplate in the formula
 
+In summary: the formula is good enough but for the case that no overrun is allowed.
+
+ 
