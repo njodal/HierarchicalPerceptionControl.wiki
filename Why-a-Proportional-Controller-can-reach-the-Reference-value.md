@@ -86,5 +86,5 @@ $$
 $$
 
 $$
-p(i+1) = Y* \sum_{j=0}^{i} X^j = \frac{1 - X^i}{1 - X} = Y * \frac{1 - X^i}{1 - X} 
+p(i+1) = Y* \sum_{j=0}^{i} X^j = Y * \frac{1 - X^i}{1 - X} 
 $$
