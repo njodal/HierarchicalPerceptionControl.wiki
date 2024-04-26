@@ -3,6 +3,7 @@ Suppose a Proportional Controller:
 $$
 e = r - p
 $$
+
 $$
 o = K*e
 $$
