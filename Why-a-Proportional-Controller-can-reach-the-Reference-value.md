@@ -27,7 +27,7 @@ Where:
 Suppose that r and D remains constant, so taking both equations:
 
 $$
-p(i+1) = p(i) + (K*(r - p(i) + D)*dt = (1 - K * r * dt) * p(i) + (r + D) * K * dt
+p(i+1) = p(i) + (K * (r - p(i) + D) * dt = (1 - K * dt) * p(i) + (r + D) * K * dt
 $$
 
 Just for simplifying calculus it is possible to define:
@@ -37,7 +37,7 @@ p(0) = 0
 $$
 
 $$
-X = 1 - K * r * dt
+X = 1 - K * dt
 $$
 
 $$
@@ -87,4 +87,8 @@ $$
 
 $$
 p(i+1) = Y* \sum_{j=0}^{i} X^j = Y * \frac{1 - X^i}{1 - X} 
+$$
+
+One interesting colorally is X must be less than 1:
+
 $$
