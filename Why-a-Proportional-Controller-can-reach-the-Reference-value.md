@@ -26,6 +26,20 @@ Suppose that r and D remains constant, so taking both equations:
 ```
 p(i+1) = p(i) + (K*(r - p(i) + D)*dt
 p(i+1) = (1 - K*r*dt)*p(i) + (r + D)*K*dt
+```
 
+If p(0) = 0, X = (1 - K*r*dt) and Y = (r + D)*K*dt, (just for simplifying calculus):
+
+```
+p(i+1) = X*p(i) + Y
+```
+
+Developing the equations:
+
+```
+p(0) = 0
+p(1) = Y
+p(2) = X*Y + Y
+p(3) = X*(X*Y + Y) + Y = Y*X^2 + Y*X + Y
 ```
 
