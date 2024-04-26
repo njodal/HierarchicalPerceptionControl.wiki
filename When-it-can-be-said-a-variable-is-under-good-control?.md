@@ -9,4 +9,11 @@ For example, if p is the speed (v) of a car and r is the reference speed the dri
 <img width="585" alt="Screen Shot 2024-04-26 at 12 08 39 PM" src="https://github.com/njodal/HierarchicalPerceptionControl/assets/28706901/107a7ae3-504c-48e6-84fe-3780954ba2c3">
 
 
-see that at the start the reference is set to 5 and current speed is 0, but after that the speed starts approximate the reference in a slowly but clear pathway.
+see that at the start the reference is set to 5 and current speed is 0, but after that the speed starts approximate the reference in a slow but clear pathway (it takes approx 5 seconds).
+
+The purpose of this article is to detail, just looking at the above graph, the signs of a good (or bad) control.
+
+# Signs of good control
+
+1. p actually match r
+2. it did not take too much
