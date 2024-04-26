@@ -92,7 +92,7 @@ $$
 One interesting corollary is X must be less than 1:
 
 $$
--1 < 1 - K * dt < 1
+-1 < |1 - K * dt| < 1
 $$
 
 
