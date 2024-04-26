@@ -49,8 +49,10 @@ So:
 
 ```
 p(i + 1) = Y*(sum(X^j) for j in range(0, i))
-p(i+1) = Y* $\sum_{i=0}^{n-1} X^i$
-
 ```
-p(i+1) = Y* $\sum_{j=0}^{i} X^j$
 
+Given the formula:
+
+$$
+\sum_{j=0}^{i+1} X^j = \frac{1 - X^i}{1 - X}
+$$
