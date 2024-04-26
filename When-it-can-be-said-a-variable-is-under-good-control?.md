@@ -35,13 +35,17 @@ $$
 e = r - p
 $$
 
-a first approach to quantify the quality of control is:
+a first approach to quantify the quality of control is to run the controller n times and sum all the errors:
 
 $$
 q = \sum_{i=0}^{n} |e(i)| 
 $$
 
-where min values represent better control (assuming r is fixed and n is big enough).
+where smaller values of q represent better control.
+
+assumptions:
+* r remains the same during the whole run
+* n is big enough
 
 Checking the formula with the above criteria:
 
