@@ -103,6 +103,14 @@ $$
 
 Which implies that to allow a bigger K dt must be smaller.
 
+Going back to the main question, in the long term it is required that p equals r, so:
+
+$$
+r = Y * \frac{1 - X^i}{1 - X} 
+$$
+
+
+
 
 
 
