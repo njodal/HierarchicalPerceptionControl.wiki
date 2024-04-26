@@ -8,3 +8,4 @@ For example, if p is the speed (v) of a car and r is the reference speed the dri
 
 <img width="585" alt="Screen Shot 2024-04-26 at 12 08 39 PM" src="https://github.com/njodal/HierarchicalPerceptionControl/assets/28706901/107a7ae3-504c-48e6-84fe-3780954ba2c3">
 
+see that at the start the reference is set to 5 and current speed is 0, but after that the speed stars approximate the reference in a slowly but clear pathway.
