@@ -27,10 +27,6 @@ Where:
 Suppose that r and D remains constant, so taking both equations:
 
 $$
-h = 1
-$$
-
-$$
 p(i+1) = p(i) + (K*(r - p(i) + D)*dt = (1 - K*r*dt)*p(i) + (r + D)*K*dt
 $$
 
