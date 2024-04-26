@@ -33,6 +33,12 @@ $$
 If p(0) = 0, X = (1 - K * r * dt) and Y = (r + D) * K * dt, (just for simplifying calculus):
 
 $$
+p(0) = 0
+X = 1 - K * r * dt
+Y = (r + D) * K * dt
+$$
+
+$$
 p(i+1) = X*p(i) + Y
 $$
 
