@@ -38,8 +38,10 @@ $$
 a first approach to quantify the quality of control is:
 
 $$
-\sum_{0}{n} |e| 
+\sum_{0}^{n} |e| 
 $$
+
+where min values represent better control.
 
 
 so the new criteria must be (assuming r remains unchanged):
