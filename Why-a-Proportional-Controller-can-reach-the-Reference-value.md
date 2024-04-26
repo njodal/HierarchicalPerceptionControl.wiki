@@ -117,10 +117,7 @@ $$
 
 so the only way to p tend to r is with D = 0
 
-QED!
-$$
-r \approx \frac{(r + D) * K * dt}{K * dt} \approx r + D
-$$
+*QED!
 
 
 
