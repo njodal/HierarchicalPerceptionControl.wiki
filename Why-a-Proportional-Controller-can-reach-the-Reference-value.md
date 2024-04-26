@@ -112,9 +112,12 @@ $$
 if n is big enough X^n will tend to 0, so:
 
 $$
-r \approx \frac{Y}{1 - X} 
+r \approx \frac{Y}{1 - X} \approx \frac{(r + D) * K * dt}{K * dt} \approx r + D
 $$
 
+so the only way to p tend to r is with D = 0
+
+QED!
 $$
 r \approx \frac{(r + D) * K * dt}{K * dt} \approx r + D
 $$
