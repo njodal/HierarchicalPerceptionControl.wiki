@@ -28,8 +28,9 @@ Suppose that r and D remains constant, so taking both equations:
 
 $$
 
-p(i+1) = p(i) + (K*(r - p(i) + D)*dt = (1 - K*r*dt)*p(i) + (r + D)*K*dt
+p(i+1) = p(i) + (K*(r - p(i) + D)*dt
 $$
+
 
 
 If p(0) = 0, X = (1 - K*r*dt) and Y = (r + D)*K*dt, (just for simplifying calculus):
