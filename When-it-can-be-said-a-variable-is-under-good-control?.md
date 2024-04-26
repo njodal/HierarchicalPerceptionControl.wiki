@@ -49,7 +49,7 @@ Checking the formula with the above criteria:
 1. p actually match r
   * this means |e| tend to 0, so the formula is ok
 2. it did not take to long
-  * also correct, smaller values represent the match was sooner
+  * also correct, smaller values represent the match was achieved sooner
 
 ## Bad signs
 1. p runs out of bounds
