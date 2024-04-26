@@ -101,6 +101,8 @@ $$
 K * dt < 1
 $$
 
+Which implies that to allow a bigger K dt must be smaller.
+
 
 
 
