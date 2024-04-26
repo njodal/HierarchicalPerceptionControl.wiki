@@ -116,7 +116,7 @@ r \approx \frac{Y}{1 - X}
 $$
 
 $$
-r \approx \frac{(r + D) * K * dt}{K * dt} /approx r + D
+r \approx \frac{(r + D) * K * dt}{K * dt} \approx r + D
 $$
 
 
