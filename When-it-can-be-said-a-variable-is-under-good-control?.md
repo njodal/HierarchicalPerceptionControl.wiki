@@ -35,6 +35,13 @@ $$
 e = r - p
 $$
 
+a first approach to quantify the quality of control is:
+
+$$
+\sum_{0}{n} |e| 
+$$
+
+
 so the new criteria must be (assuming r remains unchanged):
 
 1. e is smaller over time (good):
