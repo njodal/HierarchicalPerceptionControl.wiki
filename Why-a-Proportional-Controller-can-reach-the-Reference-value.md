@@ -16,9 +16,9 @@ Where:
 
 and a simple rule (based on acceleration) to obtain the following p after obtaining o:
 
-```
+$$
 p(i+1) = p(i) + (o(i) + D)*dt
-```
+$$
 
 Where:
 * D: a disturbance found in the environment (ex: counter wind in a car)
