@@ -101,12 +101,12 @@ $$
 K * dt < 1
 $$
 
-Which implies that to allow a bigger K dt must be smaller.
+Which implies that to allow a bigger K, dt must be smaller.
 
 Going back to the main question, in the long term it is required that p equals r, so:
 
 $$
-r = Y * \frac{1 - X^n}{1 - X} 
+r = Y * \frac{1 - X^n}{1 - X} = (1 - X^n)\frac{Y}{1 - X} = (1 - X^n)\frac{(r + D) * K * dt}{K * dt} = (1 - X^n) * (r + D)  
 $$
 
 if n is big enough X^n will tend to 0, so:
