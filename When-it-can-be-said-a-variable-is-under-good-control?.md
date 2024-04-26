@@ -37,9 +37,14 @@ $$
 
 so the new criteria must be (assuming r remains unchanged):
 
-1. e is smaller over time:
+1. e is smaller over time (good):
 
 $$
 |\Delta e| \to 0
 $$
 
+2. e converge quickly to 0 (good):
+
+$$
+\sum |e| 
+$$
