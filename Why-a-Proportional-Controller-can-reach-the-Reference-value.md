@@ -89,6 +89,10 @@ $$
 p(i+1) = Y* \sum_{j=0}^{i} X^j = Y * \frac{1 - X^i}{1 - X} 
 $$
 
-One interesting colorally is X must be less than 1:
+One interesting corollary is X must be less than 1:
 
 $$
+abs(1 - K * dt) < 1
+$$
+
+
