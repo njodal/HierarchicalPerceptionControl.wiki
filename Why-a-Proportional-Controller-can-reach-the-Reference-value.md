@@ -34,7 +34,11 @@ If p(0) = 0, X = (1 - K * r * dt) and Y = (r + D) * K * dt, (just for simplifyin
 
 $$
 p(0) = 0
+$$
+$$
 X = 1 - K * r * dt
+$$
+$$
 Y = (r + D) * K * dt
 $$
 
