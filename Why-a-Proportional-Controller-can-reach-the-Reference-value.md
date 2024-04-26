@@ -30,7 +30,7 @@ $$
 p(i+1) = p(i) + (K*(r - p(i) + D)*dt = (1 - K * r * dt) * p(i) + (r + D) * K * dt
 $$
 
-If p(0) = 0, X = (1 - K * r * dt) and Y = (r + D) * K * dt, (just for simplifying calculus):
+Just for simplifying calculus it is possible to define:
 
 $$
 p(0) = 0
@@ -44,7 +44,7 @@ $$
 Y = (r + D) * K * dt
 $$
 
-So:
+Then:
 
 $$
 p(i+1) = X*p(i) + Y
