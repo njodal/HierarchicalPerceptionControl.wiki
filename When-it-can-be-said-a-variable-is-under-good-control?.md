@@ -1,4 +1,4 @@
-Suppose a variable p that changes over time. It is said is under control if it's value remains as close as possible to a given value r:
+Suppose a variable p that changes over time. It is said it is under control if it's value remains as close as possible to a given value r regarding the external disturbance:
 
 $$
 p \approx r
@@ -42,10 +42,6 @@ q = \sum_{i=0}^{n} |e(i)|
 $$
 
 where smaller values of q represent better control.
-
-assumptions:
-* r remains the same during the whole run
-* n is big enough
 
 Checking the formula with the above criteria:
 
