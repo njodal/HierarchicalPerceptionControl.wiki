@@ -17,7 +17,7 @@ Notes:
 * in real case scenarios the o variable has two types of constraints:
   * min and max values
      * ex: in car the accelerator pedal must be contrainted from 0 to 100
-  * how is the rate of change
+  * the rate of change
      * ex: in the above example it is not physically possible to go from 0 to 100 immediately
 
 # Example with a proportional law
