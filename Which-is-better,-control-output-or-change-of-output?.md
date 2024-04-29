@@ -44,10 +44,27 @@ $$
 p(i+1) = p(i) + (o(i-1) + K(r - p(i-1)) + D)dt = p(i) - K * dt * p(i-1) + o(i-1)dt + K(r + D)dt
 $$
 
+Assuming r and D fixed, p(0) = 0 and
+
 $$
-p(i+1) = p(i) + (o(i-1) + K(r - p(i-1)) + D)dt = p(i) - K * dt * p(i-1)
+X = K(r + D)dt
 $$
 
+$$
+p(2) = X
+$$
+
+$$
+o(2) = Kr
+$$
+
+$$
+p(3) = X + X = 2X
+$$
+
+$$ 
+o(3) = Kr + K(r - X)dt = K(r + rdt - Xdt)
+$$
 
 
 
