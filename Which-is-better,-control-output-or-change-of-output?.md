@@ -40,5 +40,10 @@ $$
 
 where D is an outside disturbance (ex: an slope in the car path) and dt the time at which the applied.
 
+$$
+p(i+1) = p(i) + (o(i-1) + K(r - p(i-1)) + D)dt = p(i) - K*dt*p(i-1) + o(i-1)dt + K(r + D)dt
+$$
+
+
 
 
