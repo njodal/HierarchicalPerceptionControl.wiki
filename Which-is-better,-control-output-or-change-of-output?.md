@@ -45,7 +45,7 @@ p(i+1) = p(i) + (o(i-1) + K(r - p(i-1)) + D)dt = p(i) - K*dt*p(i-1) + o(i-1)dt +
 $$
 
 $$
-p(i+1) = p(i) + (o(i-1) + K(r - p(i-1)) + D)dt 
+p(i+1) = p(i) + (o(i-1) + K(r - p(i-1)) + D)dt = p(i) - K*dt*p(i-1)
 $$
 
 
