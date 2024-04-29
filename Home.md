@@ -17,7 +17,7 @@ Some of the examples that comes built in are:
 # Miscellaneous
 
 * [[When it can be said a variable is under good control?]]
-* [[Why a Proportional Controller can reach the Reference value]]
+* [[Why a Proportional Controller can not reach the Reference value]]
 
 
 
