@@ -14,10 +14,11 @@ Some of the examples that comes built in are:
 
 [[Playgrounds]]
 
-# Miscellaneous
+# Some random thoughts about control
 
 * [[When it can be said a variable is under good control?]]
 * [[Why a Proportional Controller can not reach the Reference value]]
+* [[Which is better, control output or change of output?]]
 
 
 
