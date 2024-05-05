@@ -29,13 +29,13 @@ $$
 $$
 
 $$
-o_(i+1) = o(i) + K(r - p(i))
+o_{i+1} = o_i + K(r - p_i)
 $$
 
 assuming a simple plant model:
 
 $$
-p(i+1) = p(i) + (o(i) + D)dt
+p_{i+1} = p_i + (o_i + D)dt
 $$
 
 where D is an outside disturbance (ex: an slope in the car path) and dt the time at which the applied.
