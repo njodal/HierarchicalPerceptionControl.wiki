@@ -63,9 +63,11 @@ p_3 = X + X = 2X
 $$
 
 $$ 
-o_3 = Kr + K(r - X)dt = K(r + rdt - Xdt)
+o_3 = Kr + K(r - X) = K(2r - X)
 $$
 
+$$
+p_4 = 2X + (K(2r - X) + D)dt = 
 
 
 
