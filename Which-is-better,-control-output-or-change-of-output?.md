@@ -67,11 +67,11 @@ o_3 = o_2 + K(r - p_2) = Kr + K(r - X) = K(2r - X)
 $$
 
 $$
-p_4 = p_3 + (o_3 + D)dt = 2X + (K(2r - X) + D)dt = (2 - Kdt)X + (2Kr + D)dt
+p_4 = p_3 + (o_3 + D)dt = 2X + (K(2r - X) + D)dt = 2X + 2Krdt - KXdt + Ddt = (2 - Kdt)X + (2Kr + D)dt
 $$
 
 $$
-o_4 = o_3 + K(r - p_3) = K(2r - X) + k(r - 2X) = 3K(r - X)
+o_4 = o_3 + K(r - p_3) = K(2r - X) + K(r - 2X) = 3K(r - X)
 $$
 
 
