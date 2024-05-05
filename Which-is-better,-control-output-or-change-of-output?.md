@@ -59,7 +59,7 @@ o_2 = Kr
 $$
 
 $$
-p_3 = p_2 + (o_2 + D)dt = X + (Kr + D)dt = Kr + KDdt + Krdt + Ddt = Kr + (KD + Kr + D) dt
+p_3 = p_2 + (o_2 + D)dt = X + (Kr + D)dt 
 $$
 
 $$ 
