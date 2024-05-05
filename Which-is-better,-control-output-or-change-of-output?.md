@@ -29,7 +29,7 @@ $$
 $$
 
 $$
-o(i+1) = o(i) + K(r - p(i))
+o_i+1 = o(i) + K(r - p(i))
 $$
 
 assuming a simple plant model:
