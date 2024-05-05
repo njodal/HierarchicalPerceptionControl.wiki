@@ -41,7 +41,7 @@ $$
 where D is an outside disturbance (ex: an slope in the car path) and dt the time at which the applied.
 
 $$
-p_{i+1} = p_i + (o_{i-1} + K(r - p_{i-1}) + D)dt = p_i - K * dt * p_{i-1} + o_{i-1}dt + K(r + D)dt
+p_{i+1} = p_i + (o_{i-1} + K(r - p_{i-1}) + D)dt = p_i - Kdtp_{i-1} + o_{i-1}dt + K(r + D)dt
 $$
 
 Assuming r and D fixed, p(0) = 0 and
