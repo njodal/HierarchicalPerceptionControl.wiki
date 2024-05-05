@@ -63,11 +63,12 @@ p_3 = p_2 + (o_2 + D)dt = X + (Kr + D)dt = X + X = 2X
 $$
 
 $$ 
-o_3 = Kr + K(r - X) = K(2r - X)
+o_3 = o_2 + K(r - p_2) = Kr + K(r - X) = K(2r - X)
 $$
 
 $$
-p_4 = 2X + (K(2r - X) + D)dt = 
+p_4 = 2X + (K(2r - X) + D)dt = (2 - Kdt)X + (2Kr + D)dt
+$$
 
 
 
