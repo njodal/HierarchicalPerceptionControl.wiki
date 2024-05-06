@@ -79,7 +79,7 @@ p_4 = p_3 + (o_3 + D)dt = 3rKdt + 3Ddt - DKdt^2 + 3Krdt - (Kr + 3D)Kdt^2 + Ddt =
 $$
 
 $$
-o_4 = o_3 + K(r - p_3) = 3Kr - (Kr + 3D)Kdt + Kr - (3rKdt + 3Ddt - DKdt^2)K = 4rK - rK^2dt - 3DKdt - 3rK^2dt - 3DKdt + DK^2dt^2 = 4rK - 4rK^2dt - 6DKdt + DK^2dt^2 = 4rK - (4rK + 6D - DKdt)Kdt 
+o_4 = o_3 + K(r - p_3) = 3Kr - (Kr + 3D)Kdt + Kr - (3rKdt + 3Ddt - DKdt^2)K = 4rK - (4rK + 6D - DKdt)Kdt 
 $$
 
 
