@@ -51,19 +51,27 @@ X = K(r + D)dt
 $$
 
 $$
-p_2 = X
+p_1 = 0
 $$
 
 $$
-o_2 = Kr
+o_1 = Kr
 $$
 
 $$
-p_3 = p_2 + (o_2 + D)dt = X + (Kr + D)dt 
+p_2 = 0 + Krdt + Krdt + KDdt = (2r + D)Kdt
+$$
+
+$$
+o_2 = Kr + K(r - 0) = 2Kr
+$$
+
+$$
+p_3 = p_2 + (o_2 + D)dt = (2r + D)Kdt + 2Krdt + Ddt = (4r + D)Kdt + Ddt =  
 $$
 
 $$ 
-o_3 = o_2 + K(r - p_2) = Kr + K(r - X) = K(2r - X)
+o_3 = o_2 + K(r - p_2) = 2Kr + Kr - (2r + D)K^2dt
 $$
 
 $$
