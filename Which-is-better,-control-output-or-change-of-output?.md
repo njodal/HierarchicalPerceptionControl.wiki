@@ -67,7 +67,7 @@ o_2 = Kr + K(r - Ddt) = 2Kr - DKdt
 $$
 
 $$
-p_3 = p_2 + (o_2 + D)dt = rKdt + 2Ddt + 2rKdt - DKdt^2 + Ddt = 3rKdt + 3Ddt - DKdt^2
+p_3 = p_2 + (o_2 + D)dt = rKdt + 2Ddt + 2rKdt - DKdt^2 + Ddt = 3rKdt + 3Ddt - DKdt^2 = (3rK + 3D - DKdt)dt
 $$
 
 $$ 
