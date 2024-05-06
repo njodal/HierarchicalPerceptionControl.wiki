@@ -41,17 +41,17 @@ $$
 where D is an outside disturbance (ex: an slope in the car path) and dt the time at which the applied.
 
 $$
-p_{i+1} = p_i + (o_{i-1} + K(r - p_{i-1}) + D)dt = p_i - Kp_{i-1}dt + o_{i-1}dt + K(r + D)dt
+p_{i+1} = p_i + (o_{i-1} + K(r - p_{i-1}) + D)dt = p_i - p_{i-1}Kdt + o_{i-1}dt + (r + D)Kdt
 $$
 
 Assuming r and D fixed, p(0) = 0 and
 
 $$
-X = K(r + D)dt
+X = (r + D)Kdt
 $$
 
 $$
-p_1 = 0
+p_1 = 0 + (0 + D)dt = Ddt
 $$
 
 $$
@@ -59,27 +59,27 @@ o_1 = Kr
 $$
 
 $$
-p_2 = 0 + Krdt + Krdt + KDdt = (2r + D)Kdt
+p_2 = Ddt + (Kr + D)dt = (Kr + 2D)dt
 $$
 
 $$
-o_2 = Kr + K(r - 0) = 2Kr
+o_2 = Kr + K(r - Ddt) = 2Kr - DKdt
 $$
 
 $$
-p_3 = p_2 + (o_2 + D)dt = (2r + D)Kdt + 2Krdt + Ddt = (4r + D)Kdt + Ddt =  
+p_3 = p_2 + (o_2 + D)dt = rKdt + 2Ddt + 2rKdt - DKdt^2 + Ddt = 3rKdt + 3Ddt - DKdt^2
 $$
 
 $$ 
-o_3 = o_2 + K(r - p_2) = 2Kr + Kr - (2r + D)K^2dt
+o_3 = o_2 + K(r - p_2) = 2Kr - DKdt + Kr - (Kr + 2D)Kdt = 3Kr - (Kr + 3D)Kdt
 $$
 
 $$
-p_4 = p_3 + (o_3 + D)dt = 2X + (K(2r - X) + D)dt = 2X + 2Krdt - KXdt + Ddt = (2 - Kdt)X + (2Kr + D)dt
+p_4 = p_3 + (o_3 + D)dt = 3rKdt + 3Ddt - DKdt^2 + 3Krdt - (Kr + 3D)Kdt^2 + Ddt = 6rKdt + 4Ddt - (Kr + 4D)Kdt^2 
 $$
 
 $$
-o_4 = o_3 + K(r - p_3) = K(2r - X) + K(r - 2X) = 3K(r - X)
+o_4 = o_3 + K(r - p_3) = 3Kr - (Kr + 3D)Kdt + Kr - (3rKdt + 3Ddt - DKdt^2)K = 4rK - rK^2dt - 3DKdt - 3rK^2dt - 3DKdt + DK^2dt^2 
 $$
 
 
