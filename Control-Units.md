@@ -120,6 +120,17 @@ See [here](https://d-nb.info/1208071297/34) for more details.
       definition: {type: IncrementalPID, gains: [0.1, 1.0, 0.01], bounds: [-2.0, 2.0]}
       output:     ref_acceleration
 ```
+
+### PCU
+
+Acronym of Perceptual Control Unit, it's the most used controller in the [[PCT]] community. The control law is:
+
+$
+\Delta o = \frac{(G*e - o)}{S}
+$
+
+Where G and S are the parameters. G is known as Gain and S as Slow factor (because slow the change in the output).
+
 ### PCU
 It is the most used in [[PCT]].
 
