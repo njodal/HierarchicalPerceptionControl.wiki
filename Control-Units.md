@@ -1,6 +1,6 @@
 A Control Unit in this framework is an artifact whose mission is, given a Reference signal and a Perception signal, send an Output signal in order to try the Perception signal be equal to the Reference one:
 
-`output = f(reference, perception)`
+$$output = f(reference, perception)$$
 
 # Definition
 
@@ -57,7 +57,7 @@ This is probably the most used type of control unit. There are many variation, t
 ### P
 It is one of the simplest control units, the output it's just a proportional value of the error:
 
-`output = P*error` 
+$$output = P*error$$ 
 
 So the only additional parameter is P.
 
@@ -75,7 +75,7 @@ Example:
 ### PID
 The formula is:
 
-`output = P*error + I*integral(error) + D*derivative(error)`
+$$output = P*error + I*\Integral error + D*\Delta error$$
 
 The particular parameters are:
 * gains
@@ -104,11 +104,10 @@ Example:
 
 In this case the formula is:
 
-```
-output(t) = output(t-1) + I*e + P*delta(e) + D*delta2(e)
-delta(e)  = e(t) - e(t-1)
-delta2(e) = e(t) - 2*e(t-1) + e(t-2)
-```
+$$\Delta output = I*e + P*\Delta e + D*delta2(e)$$
+$$\Delta e  = e(t) - e(t-1)$$
+$$delta2(e) = e(t) - 2*e(t-1) + e(t-2)$$
+
 
 See [here](https://d-nb.info/1208071297/34) for more details.
 
@@ -130,11 +129,6 @@ $$
 $$
 
 Where G and S are the parameters. G is known as Gain and S as Slow factor (because slow the change in the output).
-
-### PCU
-It is the most used in [[PCT]].
-
-`output(t) = output(t-1) + (G*error - output(t-1))/S` 
 
 Example: 
 
