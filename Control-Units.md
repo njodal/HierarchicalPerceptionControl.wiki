@@ -104,11 +104,11 @@ Example:
 
 In this case the formula is:
 
-$$\Delta output = I * e + P * \Delta e + D * \Delta ^2 e$$
+$$\Delta o = I * e + P * \Delta e + D * \Delta ^2 e$$
 
-$$\Delta e  = e(t) - e(t-1)$$
+$$\Delta e  = e_t - e_{t-1}$$
 
-$$delta2(e) = e(t) - 2*e(t-1) + e(t-2)$$
+$$\Delta ^2 e = e_t - 2 * e_{t-1} + e_{t-2}$$
 
 
 See [here](https://d-nb.info/1208071297/34) for more details.
