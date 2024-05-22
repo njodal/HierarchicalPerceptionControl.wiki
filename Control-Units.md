@@ -75,7 +75,7 @@ Example:
 ### PID
 The formula is:
 
-$$output = P*error + I * \Sum error + D * \Delta error$$
+$$output = P * error + I * \sum error + D * \Delta error$$
 
 The particular parameters are:
 * gains
@@ -104,7 +104,7 @@ Example:
 
 In this case the formula is:
 
-$$\Delta output = I * e + P * \Delta e + D * \Delta \sup 2 e$$
+$$\Delta output = I * e + P * \Delta e + D * \Delta ^2 e$$
 
 $$\Delta e  = e(t) - e(t-1)$$
 
