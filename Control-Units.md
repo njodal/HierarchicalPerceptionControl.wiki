@@ -125,9 +125,9 @@ See [here](https://d-nb.info/1208071297/34) for more details.
 
 Acronym of Perceptual Control Unit, it's the most used controller in the [[PCT]] community. The control law is:
 
-$
+$$
 \Delta o = \frac{(G*e - o)}{S}
-$
+$$
 
 Where G and S are the parameters. G is known as Gain and S as Slow factor (because slow the change in the output).
 
