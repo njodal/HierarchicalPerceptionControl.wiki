@@ -93,7 +93,7 @@ G(r - p) = o = -d
 $$
 
 $$
-p = /frac{Gr + d}{G}
+p = \fra{Gr + d}{G}
 $$
 
 
