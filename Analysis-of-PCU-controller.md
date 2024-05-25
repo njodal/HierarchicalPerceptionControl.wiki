@@ -34,7 +34,7 @@ $$
 G(r - p) = o
 $$
 
-if 
+if a simple model is assumed:
 
 $$
 p = o + d
