@@ -77,13 +77,13 @@ $$
 r = Y \frac{1 - X^n}{1 - X} = (1 - X^n)\frac{Y}{1 - X} = (1 - X^n)\frac{(Kr + D)t}{Kt} = (1 - X^n)\frac{(Kr + D)}{K}
 $$
 
-if n is big enough $X^n$ will tend to 0, so:
+if n is big enough $X^n \rightarrow 0$, so:
 
 $$
 r \approx \frac{(Kr + D)}{K}
 $$
 
-so the only way to p tend to r is with $D = 0$
+so the only way to $p \rightarrow r$ is with $D = 0$
 
 **QED**
 
