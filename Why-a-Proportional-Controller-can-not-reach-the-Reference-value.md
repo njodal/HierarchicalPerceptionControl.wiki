@@ -33,10 +33,6 @@ $$
 Just for simplifying calculus it is possible to define:
 
 $$
-p_0 = 0
-$$
-
-$$
 X = 1 - Kt
 $$
 
