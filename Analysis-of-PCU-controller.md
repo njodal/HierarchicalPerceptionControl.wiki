@@ -57,7 +57,7 @@ $$
 and:
 
 $$
-p = \frac{G(r - d)}{1 + G} + d
+p = \frac{G(r - d)}{1 + G} + d = \frac{G(r - d) + (1 + G)d}{1 + G} 
 $$
 
 
