@@ -63,9 +63,10 @@ $$
 and:
 
 $$
-e = r - p = r - \frac{Gr + d}{1 + G} = \frac{(1 + G)r - Gr - d}{1 + G} = = \frac{r - d}{1 + G}
+e = r - p = r - \frac{Gr + d}{1 + G} = \frac{(1 + G)r - Gr - d}{1 + G} = \frac{r - d}{1 + G}
 $$
 
+so the only way con obtain e = 0 is with r = d.
 
 
 
