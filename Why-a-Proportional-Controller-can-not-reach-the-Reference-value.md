@@ -27,23 +27,19 @@ Where:
 Suppose that r and D remains constant, so taking both equations:
 
 $$
-\Delta p = (K(r - p) + D)t = (Kr + D)t - Ktp
+\Delta p = (K(r - p) + D)t = (Kr + D - Kp)t
 $$
 
 Just for simplifying calculus:
 
 $$
-X = -Kt
-$$
-
-$$
-Y = (Kr + D)t
+Y = (Kr + D)
 $$
 
 Then:
 
 $$
-p_{i+1} = Xp_{i} + Y
+p_{i+1} = p_{i) + (Y - Kp_{i})t = (1 - Kt)p_i + Yt
 $$
 
 Developing the equations:
