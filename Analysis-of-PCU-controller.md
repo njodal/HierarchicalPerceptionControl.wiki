@@ -74,7 +74,7 @@ $$
 \Delta p = o + d
 $$
 
-The stable state is:
+the stable state is:
 
 $$
 \Delta p = 0 = o + d
