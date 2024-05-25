@@ -38,12 +38,7 @@ $$
 
 Then:
 
-
-$$p_{i+1} = 0$$
-
-$$
-p_{i+1} = p_{i) + Y - Ktp_{i}
-$$
+$$p_{i+1} = p_{i} + Y - Ktp_{i} = (1 - Kt)p_i + Y$$
 
 Developing the equations:
 
