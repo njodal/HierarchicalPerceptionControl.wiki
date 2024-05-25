@@ -1,0 +1,37 @@
+PCU is an acronym of Perceptual Control Unit, it's the most used controller in the [[PCT]] community. The control law is:
+
+$$
+\Delta o = \frac{(G * e - o)}{S}
+$$
+
+Where G and S are the parameters. G is known as Gain and S as Slow factor (because slow the change in the output).
+
+According to Rupert Young the relationship between G and S is:
+
+* if G < S then p will meet r without overshooting. The bigger S the time to meet will be longer
+* if G/2 < S then p will meet r but with overshooting
+* else the controller will produce bigger and bigger oscillations
+
+# Stable state
+
+In the stable state:
+
+$$
+\Delta o = 0
+$$
+
+So:
+
+$$
+\frac{(G * e - o)}{S} = 0
+$$
+
+$$
+G * e - o = 0
+$$
+
+$$
+G*(r - p) = o
+$$
+
+
