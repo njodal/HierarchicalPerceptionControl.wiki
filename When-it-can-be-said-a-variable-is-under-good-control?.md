@@ -75,7 +75,7 @@ G_i =
 \begin{cases} 
 100 & \text{if overrun} e_i \\
 1 & \text{otherwise}
-\end{case}
+\end{cases}
 $$
 
 
