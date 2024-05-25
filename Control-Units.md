@@ -132,6 +132,9 @@ $$
 
 Where G and S are the parameters. G is known as Gain and S as Slow factor (because slow the change in the output).
 
+See [[Analysis of PCU controller]] for more details.
+
+
 Example: 
 
 ```
