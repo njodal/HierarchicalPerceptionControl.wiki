@@ -98,6 +98,7 @@ $$
 
 $$
 e = r - p = r - \frac{Gr + d}{G} = \frac{d}{G}
+$$
 
 
 
