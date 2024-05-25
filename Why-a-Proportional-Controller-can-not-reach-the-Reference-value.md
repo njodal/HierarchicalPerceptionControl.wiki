@@ -27,7 +27,7 @@ Where:
 Suppose that r and D remains constant, so taking both equations:
 
 $$
-\Delta p = (K * (r - p + D)t = (1 - Kt)p + (r + D)Kt
+\Delta p = (K(r - p + D)t = (1 - Kt)p + (r + D)Kt
 $$
 
 Just for simplifying calculus it is possible to define:
