@@ -5,7 +5,7 @@ e = r - p
 $$
 
 $$
-o = K*e
+o = Ke
 $$
 
 Where:
@@ -14,69 +14,69 @@ Where:
 * o: output value
 * K: proportional constant
 
-and a simple rule (based on acceleration) to obtain the following p after obtaining o:
+and a simple model (based on acceleration) to obtain the following p after obtaining o:
 
 $$
-p(i+1) = p(i) + (o(i) + D)*dt
+\Delta p = (o + D)t
 $$
 
 Where:
 * D: a disturbance found in the environment (ex: counter wind in a car)
-* dt: time at which each o is calculated
+* t: time at which each o is calculated
 
 Suppose that r and D remains constant, so taking both equations:
 
 $$
-p(i+1) = p(i) + (K * (r - p(i) + D) * dt = (1 - K * dt) * p(i) + (r + D) * K * dt
+\Delta p = (K * (r - p + D)t = (1 - Kt)p + (r + D)Kt
 $$
 
 Just for simplifying calculus it is possible to define:
 
 $$
-p(0) = 0
+p_0 = 0
 $$
 
 $$
-X = 1 - K * dt
+X = 1 - Kt
 $$
 
 $$
-Y = (r + D) * K * dt
+Y = (r + D)Kt
 $$
 
 Then:
 
 $$
-p(i+1) = X*p(i) + Y
+p_{i+1} = X*p_{i} + Y
 $$
 
 Developing the equations:
 
 $$
-p(0) = 0
+p_0 = 0
 $$
 
 $$
-p(1) = Y
+p_1 = Y
 $$
 
 $$
-p(2) = X * Y + Y = Y * (X + 1)
+p_2 = XY + Y = Y(X + 1)
 $$
 
 
 $$
-p(3) = X * Y(X + 1) + Y = Y * (X^2 + X + 1)
+p_3 = XY(X + 1) + Y = Y(X^2 + X + 1)
 $$
 
 $$
-p(4) = X * Y * (X^2 + X + 1) + Y = Y * (X^3 + X^2 + X + 1)
+p_4 = XY(X^2 + X + 1) + Y = Y(X^3 + X^2 + X + 1)
 $$
 
 In general:
 
 $$
-p(i + 1) = Y * \sum_{j=0}^{i} X^j 
+p_{i + 1} = Y * \sum_{j=0}^{i} X^j 
 $$
 
 Given the formula:
@@ -86,22 +86,22 @@ $$
 $$
 
 $$
-p(i+1) = Y \sum_{j=0}^{i} X^j = Y \frac{1 - X^i}{1 - X} 
+p_{i+1} = Y \sum_{j=0}^{i} X^j = Y \frac{1 - X^i}{1 - X} 
 $$
 
 One interesting corollary is X must be less than 1:
 
 $$
-|1 - K * dt| < 1
+|1 - Kt| < 1
 $$
 
 so:
 
 $$
-K * dt < 1
+Kt < 1
 $$
 
-Which implies that to allow a bigger K, dt must be smaller.
+Which implies that to allow a bigger K, t must be smaller.
 
 Going back to the main question, in the long term it is required that p equals r, so:
 
