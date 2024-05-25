@@ -1,7 +1,7 @@
 PCU is an acronym of Perceptual Control Unit, it's the most used controller in the [[PCT]] community. The control law is:
 
 $$
-\Delta o = \frac{(G * e - o)}{S}
+\Delta o = \frac{(Ge - o)}{S}
 $$
 
 Where G and S are the parameters. G is known as Gain and S as Slow factor (because slow the change in the output).
@@ -23,15 +23,37 @@ $$
 So:
 
 $$
-\frac{(G * e - o)}{S} = 0
+\frac{(Ge - o)}{S} = 0
 $$
 
 $$
-G * e - o = 0
+Ge - o = 0
 $$
 
 $$
-G*(r - p) = o
+G(r - p) = o
 $$
+
+if 
+
+$$
+p = o + d
+$$
+
+then:
+
+$$
+G(r - o - d) = o
+$$
+
+$$
+G(r - d) = (1 + G)o
+$$
+
+$$
+\frac{G(r - d)}{1 + G} = o
+$$
+
+
 
 
