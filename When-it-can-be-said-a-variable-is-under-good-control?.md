@@ -69,7 +69,7 @@ $$q = \sum_{i=0}^{n} G_i|e_i| $$
 $$
 G_i = 
 \begin{cases} 
-100 & \text{if} sign(e_0) \neg sign(e_i) \\
+100 & \text{if } sign(e_0) \neq sign(e_i) \\
 1 & \text{otherwise}
 \end{cases}
 $$
