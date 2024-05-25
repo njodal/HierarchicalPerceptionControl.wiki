@@ -62,13 +62,9 @@ Checking the formula with the above criteria:
 
 In summary: the formula is good enough but for the case that no overrun is allowed.
 
-To contemplate the overrun problem is to add a penalty in case of overrun:
+An easy way to contemplate the overrun problem is to add a penalty in case of overrun:
 
 $$q = \sum_{i=0}^{n} G_i|e_i| $$
-
-where:
-
-$$G_i = 100 if overrun(e_i) else 1$$
 
 $$
 G_i = 
