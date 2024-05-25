@@ -96,6 +96,8 @@ $$
 p = \frac{Gr + d}{G}
 $$
 
+$$
+e = r - p = r - \frac{Gr + d}{G} = \frac{d}{G}
 
 
 
