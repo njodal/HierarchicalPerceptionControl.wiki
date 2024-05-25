@@ -32,15 +32,11 @@ If it is possible to define a formula that measure the quality of control, some 
 
 Given p and r both changes, seems better to measure the error instead:
 
-$$
-e = r - p
-$$
+$$e = r - p$$
 
 a first approach to quantify the quality of control is to run the controller n times and sum all the errors:
 
-$$
-q = \sum_{i=0}^{n} |e(i)| 
-$$
+$$q = \sum_{i=0}^{n} |e_i| $$
 
 where smaller values of q represent better control.
 
@@ -48,7 +44,7 @@ Checking the formula with the above criteria:
 
 ## Good signs
 1. p actually match r
-  * this means |e| tend to 0, so the formula is ok
+  * this means $|e| \rightarrow 0$, so the formula is ok
 2. it did not take to long
   * also correct, smaller values represent the match was achieved sooner
 3. actuator does not have abrupt abrupt changes
@@ -65,5 +61,17 @@ Checking the formula with the above criteria:
   * incorrect, this case is not contemplate in the formula
 
 In summary: the formula is good enough but for the case that no overrun is allowed.
+
+To contemplate the overrun problem is to add a penalty in case of overrun:
+
+$$q = \sum_{i=0}^{n} G_i|e_i| $$
+
+where:
+
+$$G_i = 100 if overrun(e_i) else 1$$
+
+
+
+
 
  
