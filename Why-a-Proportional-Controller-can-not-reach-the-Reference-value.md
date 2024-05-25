@@ -27,23 +27,23 @@ Where:
 Suppose that r and D remains constant, so taking both equations:
 
 $$
-\Delta p = (K(r - p + D)t = (1 - Kt)p + (r + D)Kt
+\Delta p = (K(r - p) + D)t = (Kr + D)t - Ktp
 $$
 
-Just for simplifying calculus it is possible to define:
+Just for simplifying calculus:
 
 $$
-X = 1 - Kt
+X = -Kt
 $$
 
 $$
-Y = (r + D)Kt
+Y = (Kr + D)t
 $$
 
 Then:
 
 $$
-p_{i+1} = X*p_{i} + Y
+p_{i+1} = Xp_{i} + Y
 $$
 
 Developing the equations:
@@ -62,7 +62,7 @@ $$
 
 
 $$
-p_3 = XY(X + 1) + Y = Y(X^2 + X + 1)
+p_3 = YX(X + 1) + Y = Y(X^2 + X + 1) 
 $$
 
 $$
@@ -80,6 +80,8 @@ Given the formula:
 $$
 \sum_{j=0}^{i-1} X^j = \frac{1 - X^i}{1 - X}
 $$
+
+note that $X = -Kt$ with K and t positive, so X can never be 1.
 
 $$
 p_{i+1} = Y \sum_{j=0}^{i} X^j = Y \frac{1 - X^i}{1 - X} 
