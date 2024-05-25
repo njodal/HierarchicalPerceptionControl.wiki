@@ -39,7 +39,7 @@ $$
 Then:
 
 $$
-p_{i+1} = p_{i) + (Y - Kp_{i})t = (1 - Kt)p_i + Yt
+p_{i+1} = p_{i) + (Y - Kp_{i})t = (1 - Kt)p_{i} + Yt
 $$
 
 Developing the equations:
