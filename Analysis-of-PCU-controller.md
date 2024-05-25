@@ -68,6 +68,35 @@ $$
 
 so the only way con obtain e = 0 is with r = d.
 
+in case the model is a little more sophisticated:
+
+$$
+\Delta p = o + d
+$$
+
+The stable state is:
+
+$$
+\Delta p = 0 = o + d
+$$
+
+so 
+
+$$ 
+o = - d
+$$
+
+then
+ 
+$$
+G(r - p) = o = -d
+$$
+
+$$
+p = /frac{Gr + d}{G}
+$$
+
+
 
 
 
