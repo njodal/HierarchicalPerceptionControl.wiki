@@ -104,13 +104,13 @@ Which implies that to allow a bigger K, t must be smaller.
 Going back to the main question, in the long term it is required that p equals r, so:
 
 $$
-r = Y \frac{1 - X^n}{1 - X} = (1 - X^n)\frac{Y}{1 - X} = (1 - X^n)\frac{(Kr + D)t}{1 + Kt} = (1 - X^n) (r + D)  
+r = Y \frac{1 - X^n}{1 - X} = (1 - X^n)\frac{Y}{1 - X} = (1 - X^n)\frac{(Kr + D)t}{1 + Kt}   
 $$
 
 if n is big enough $X^n$ will tend to 0, so:
 
 $$
-r \approx r + D
+r \approx \frac{(Kr + D)t}{1 + Kt}
 $$
 
 so the only way to p tend to r is with D = 0
