@@ -83,7 +83,7 @@ $$
 r \approx \frac{(Kr + D)}{K}
 $$
 
-so the only way to p tend to r is with D = 0
+so the only way to p tend to r is with $D = 0$
 
 **QED**
 
