@@ -66,7 +66,7 @@ $$
 e = r - p = r - \frac{Gr + d}{1 + G} = \frac{(1 + G)r - Gr - d}{1 + G} = \frac{r - d}{1 + G}
 $$
 
-so the only way to obtain $$e = 0$$ is with r = d.
+so the only way to obtain $e = 0$ is with $r = d$.
 
 in case the model is a little more sophisticated:
 
