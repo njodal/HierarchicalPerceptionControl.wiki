@@ -105,7 +105,7 @@ $$
 r = Y \frac{1 - X^n}{1 - X} = (1 - X^n)\frac{Y}{1 - X} = (1 - X^n)\frac{(r + D) * K * dt}{K * dt} = (1 - X^n) (r + D)  
 $$
 
-if n is big enough X^n will tend to 0, so:
+if n is big enough $X^n$ will tend to 0, so:
 
 $$
 r \approx r + D
