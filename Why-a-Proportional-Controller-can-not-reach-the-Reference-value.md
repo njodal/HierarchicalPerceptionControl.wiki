@@ -87,6 +87,12 @@ so the only way to $p \rightarrow r$ is with $D = 0$
 
 **QED**
 
+Another corrolary is the p will be:
+
+$$ 
+p = \frac{(Kr + D)}{K}
+$$
+
 
 
 
