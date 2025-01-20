@@ -76,7 +76,9 @@ $$
 
 Anyway, there is a one case to take in count: a brief but intense overrun:
 
+<img width="433" alt="Image" src="https://github.com/user-attachments/assets/66f5fe15-a742-4808-aa03-78d27983e3b3" />
 
+to contemplate this case another penalty must be included
 
 
 
