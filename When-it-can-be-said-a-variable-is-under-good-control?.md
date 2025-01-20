@@ -48,7 +48,7 @@ Checking the formula with the above criteria:
 2. it did not take to long
   * also correct, smaller values represent the match was achieved sooner
 3. actuator does not have abrupt abrupt changes
-  * to taken in count with this formula
+  * not taken in count with this formula
 
 ## Bad signs
 1. p runs out of bounds
@@ -58,7 +58,7 @@ Checking the formula with the above criteria:
 3. p oscillate around r
   * correct, given the summation is with |e| summation will be big
 4. p overrun r
-  * incorrect, this case is not contemplate in the formula
+  * incorrect, this case is not contemplated in the formula
 
 In summary: the formula is good enough but for the case that no overrun is allowed.
 
