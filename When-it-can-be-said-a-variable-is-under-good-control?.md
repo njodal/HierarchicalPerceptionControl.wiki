@@ -74,6 +74,8 @@ G_i =
 \end{cases}
 $$
 
+Anyway, there is a one case to take in count: a brief but intense overrun:
+
 
 
 
