@@ -70,6 +70,13 @@ $$
 $$
 o_3 = r - D + r - 3r - 2D = -3r - 3D
 $$
+$$
+p_4 = 4r - D - 3r - 2D -3r - 3D + r + D = -r - 5D
+$$
+$$
+o_4 = -3r - 3D + r + -4r + D = -6r - 2D
+$$
+
 ## Long version
 Assuming r and D fixed, p(0) = 0 and
 
