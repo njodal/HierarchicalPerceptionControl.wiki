@@ -47,9 +47,15 @@ $$
 Simplifying with K=dt=1, r and D fixed:
 
 $$
-p_{i+1} = p_i + (o_{i-1} + r - p_{i-1}) + D = p_i - p_{i-1} + o_{i-1} + (r + D)
+p_{i+1} = p_i + (o_{i-1} + r - p_{i-1}) + D = p_i - p_{i-1} + o_{i-1} + r + D
 $$
 
+So starting from $p_0 = 0$:
+
+$$
+p_1 = r + D
+o_1 = r
+$$
 
 ## Long version
 Assuming r and D fixed, p(0) = 0 and
