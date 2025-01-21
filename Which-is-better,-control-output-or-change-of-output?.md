@@ -54,7 +54,15 @@ So starting from $p_0 = 0$:
 
 $$
 p_1 = r + D
+$$
+$$
 o_1 = r
+$$
+$$
+p_2 = r + D + r + r + D = 3r + 2D
+$$
+$$
+o_2 = r + r - r - D = r - D
 $$
 
 ## Long version
