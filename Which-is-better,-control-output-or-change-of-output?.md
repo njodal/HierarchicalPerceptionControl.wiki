@@ -95,6 +95,21 @@ $$
 o_7 = -4r - 3D + r - r + 4D = -4r + D 
 $$
 
+so:
+
+$$
+p_i = f_r(i)r + f_d(i)D
+$$
+
+where:
+$$
+f_r = {1, 2, 2, 3, 1, -3}
+$$
+$$
+f_d = {1, 2, 2, 2, 0, -4}
+$$
+
+Conclusion: I don't know
 
 ## Long version
 Assuming r and D fixed, p(0) = 0 and
