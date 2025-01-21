@@ -100,7 +100,7 @@ $$
 e = r - p = r - \frac{Gr + d}{G} = \frac{d}{G}
 $$
 
-
+So the bigger G the error will be smallest, but anyway never be 0.
 
 
 
