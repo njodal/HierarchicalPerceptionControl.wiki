@@ -88,6 +88,13 @@ $$
 $$
 o_6 = -2r - 3D + r - 3r = -4r - 3D
 $$
+$$
+p_7 = r -4D - 3r -2r - 3D + r + D = -3r - 6D 
+$$
+$$
+o_7 = -4r - 3D + r - r + 4D = -4r + D 
+$$
+
 
 ## Long version
 Assuming r and D fixed, p(0) = 0 and
