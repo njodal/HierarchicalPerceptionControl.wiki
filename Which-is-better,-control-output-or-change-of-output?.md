@@ -56,25 +56,37 @@ $$
 p_1 = r + D
 $$
 $$
-o_1 = r
+o_1 = 0
 $$
 $$
-p_2 = r + D + r + r + D = 3r + 2D
+p_2 = r + D + r + D = 2r + 2D
 $$
 $$
-o_2 = r + r - r - D = r - D
+o_2 = 0 + r + r + D = 2r + D
 $$
 $$
-p_3 = 3r + 2D - r - D + r - D + r + D = 4r - D
+p_3 = 2r + 2D - r - D + 0 + r + D = 2r + 2D
 $$
 $$
-o_3 = r - D + r - 3r - 2D = -3r - 3D
+o_3 = 2r + D + r - 2r - 2D = r - D
 $$
 $$
-p_4 = 4r - D - 3r - 2D -3r - 3D + r + D = -r - 5D
+p_4 = 2r + 2D - 2r - 2D + 2r + D + r + D = 3r + 2D 
 $$
 $$
-o_4 = -3r - 3D + r + -4r + D = -6r - 2D
+o_4 = r - D + r - 2r - 2D = -3D
+$$
+$$
+p_5 = 3r + 2D -2r - 2D + r - D + r + D = 3r  
+$$
+$$
+o_5 = -3D + r - 3r - 2D = -2r - 3D
+$$
+$$
+p_6 = 3r - 3r - 2D - 3D + r + D = r - 4D  
+$$
+$$
+o_6 = -2r - 3D + r - 3r = -4r - 3D
 $$
 
 ## Long version
