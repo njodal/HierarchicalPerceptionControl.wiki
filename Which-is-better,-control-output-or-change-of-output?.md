@@ -64,7 +64,12 @@ $$
 $$
 o_2 = r + r - r - D = r - D
 $$
-
+$$
+p_3 = 3r + 2D - r - D + r - D + r + D = 4r - D
+$$
+$$
+o_3 = r - D + r - 3r - 2D = -3r - 3D
+$$
 ## Long version
 Assuming r and D fixed, p(0) = 0 and
 
