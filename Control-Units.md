@@ -111,7 +111,7 @@ $$\Delta e  = e_t - e_{t-1}$$
 $$\Delta ^2 e = e_t - 2 * e_{t-1} + e_{t-2}$$
 
 
-See [here](https://d-nb.info/1208071297/34) for more details.
+The idea is to react to the error, the first derivative of the error and the second one (if error is a position, then the controller react to a mix of the position, the speed and acceleration). See [here](https://d-nb.info/1208071297/34) for more details.
 
 ```
   - control:
