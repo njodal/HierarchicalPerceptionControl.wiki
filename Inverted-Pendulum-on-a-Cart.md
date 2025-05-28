@@ -1,1 +1,1 @@
-See [CartPole].
+See [[CartPole]].
