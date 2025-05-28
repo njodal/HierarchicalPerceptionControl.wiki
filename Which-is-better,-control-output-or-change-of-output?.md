@@ -20,6 +20,18 @@ Notes:
   * the rate of change
      * ex: in the above example it is not physically possible to go from 0 to 100 immediately
 
+# Short answer
+Using the change of the output for controlling the perception is only relevant in the case of a pure Proportional Controller, it has some advantages:
+
+* it can reach the Reference Value ([[aa|bb]])
+
+but some big disadvantages:
+
+* very difficult to tune 
+* almost impossible to avoid overreach
+
+So short answer: it is better to control output, not it change.
+
 # Example with a proportional law
 
 For example a simple proportional law:
