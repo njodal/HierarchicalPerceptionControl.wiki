@@ -1,3 +1,5 @@
+A known fact in Control Theory is a pure Proportional Controller can't achieve the Reference values (there is always some offset between the perceived and reference value). The purpose of this article is to demonstrate why this happens.
+
 Suppose a Proportional Controller:
 
 $$e = r - p$$
