@@ -23,7 +23,7 @@ Notes:
 # Short answer
 Using the change of the output for controlling the perception is only relevant in the case of a pure Proportional Controller, it has some advantages:
 
-* it can reach the Reference Value ([[a Proportional can't not|Why ]])
+* it can reach the Reference Value ([[a Proportional can't not|Why a Proportional Controller can not reach the Reference value]])
 
 but some big disadvantages:
 
