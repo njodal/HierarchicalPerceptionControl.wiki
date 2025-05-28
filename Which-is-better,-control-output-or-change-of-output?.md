@@ -30,7 +30,7 @@ but some big disadvantages:
 * very difficult to tune 
 * almost impossible to avoid overreach
 
-So short answer: it is better to control output, not it change.
+So short answer is: it is better to control output, not it change.
 
 # Example with a proportional law
 
