@@ -66,7 +66,8 @@ To see the effect of differents parameters values use:
 
 `python view_cart_pole_move.py`
 
+# Control Strategies
 
-
+See [[Inverted Pendulum Control Strategies]]
 
 
