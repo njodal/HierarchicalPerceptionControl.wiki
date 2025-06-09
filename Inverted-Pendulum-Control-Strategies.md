@@ -1,5 +1,5 @@
 # Perceptual Control Theory based
-* [Implementation of a Perceptual Controller for an Inverted Pendulum Robot](https://www.researchgate.net/publication/340134899_Implementation_of_a_Perceptual_Controller_for_an_Inverted_Pendulum_Robot)
+* [Implementation of a Perceptual Controller for an Inverted Pendulum Robot](https://d-nb.info/1210995573/34)
   * it has a complete implementation (including the constants) and a comparison with an LQR controller
   * one of the conclusions is that the PCT controller behaves similarly to the LQR under normal conditions, but handles disturbances much better (in the sense that it returns to equilibrium more quickly)
   
